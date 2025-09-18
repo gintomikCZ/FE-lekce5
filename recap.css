@@ -1,0 +1,14 @@
+
+/*
+
+display: flex, inline-flex
+
+nastavení na kontajneru:
+  - flex-direction: row, column
+  - justify-content: flex-start, flex-end, center, space-between, space-evenly, space-around
+  - align-items: stretch, flex-start, flex-end, center
+
+  - flex-wrap: nowrap, wrap
+  - align-content: flex-start, flex-end, center, space-between, space-evenly, space-around
+
+*/

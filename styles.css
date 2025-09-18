@@ -1,0 +1,23 @@
+body, html {
+  padding: 0;
+  margin: 0;
+}
+
+
+h1, p {
+  text-align: center;
+}
+
+section {
+  padding: 1rem;
+}
+
+@media (min-width: 500px) {
+  body {
+    display: flex;
+  }
+  section {
+    width: 50%;
+  }
+}
+

@@ -1,0 +1,98 @@
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  border: 2px solid black;
+  width: 400px;
+  height: 400px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px 20px; */
+  justify-content: center;
+  align-items: center;
+}
+
+.container > div {
+  display: flex;
+  flex-direction: row;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .square:first-child {
+  background: lightpink;
+}
+
+.square:nth-child(2) {
+  background: lightblue;
+}
+
+.square:nth-child(3) {
+  background: lightgreen;
+}
+.square:nth-child(4) {
+  background: violet;
+}
+.square:nth-child(5) {
+  background: yellow;
+} */
+
+.bg-pink {
+  background: lightpink;
+}
+.bg-yellow {
+  background: yellow;
+}
+.bg-blue {
+  background: lightblue;
+}
+.bg-violet {
+  background: violet;
+}
+.bg-green {
+  background: lightgreen;
+}
+
+
+.absolute-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*
+display: block, inline, inline-block, none
+display: flex; (kontajner se chová jako blokový, ale uvnitř něho platí technologie flexbox;
+display: inline-flex; (kontajner se chová jako inline-blokový, ale uvnitř něho platí technologie flexbox;
+*/
+
+
+/*
+hlavní osa - defaultně to je X (horizontála)
+vedlejší osa - defaultně to je Y (vertikála)
+
+flexbox automaticky zarovná dceřinné elementy po hlavní ose
+
+flex container
+flex items
+
+
+flex-direction: row (default), column, row-reverse, column-reverse
+
+gap, row-gap, column-gap
+
+justify-content: uspořádání items na hlavní ose / rozdělení volného místa na hlavní ose
+    flex-start (default), flex-end, center, space-between, space-around, space-evenly
+
+align-items: uspořádání items na vedlejší ose / rozdělení volného místa na vedlejší ose
+    stretch(default), flex-start, flex-end, center
+*/

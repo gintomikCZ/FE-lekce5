@@ -1,0 +1,55 @@
+.container {
+  border: 2px solid black;
+  width: 400px;
+  height: 400px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: row;
+  /* gap: 10px 20px; */
+  flex-wrap: wrap;
+  /* justify-content: center; */
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  column-gap:30px;
+  row-gap: 10px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-pink {
+  background: lightpink;
+}
+
+.bg-yellow {
+  background: yellow;
+}
+
+.bg-blue {
+  background: lightblue;
+}
+
+.bg-violet {
+  background: violet;
+}
+
+.bg-green {
+  background: lightgreen;
+}
+
+
+
+/*
+
+flex-wrap: povoluje nebo zakazuje zalamování flex-items
+  nowrap(default), wrap
+
+align-content: rozhoduje o rozmístění řádků / sloupců při zalamování po vedlejší ose
+
+*/

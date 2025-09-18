@@ -1,0 +1,17 @@
+.title {
+  width: 50%;
+  border: 1px solid black;
+  display: flex;
+  height: 40px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.closing-x {
+  cursor: pointer;
+  padding: .5rem;
+}
+
+.header {
+  padding: 0 .5rem;
+}
